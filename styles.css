@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+* { 
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+}
+.container {
+    width: 100%;
+    margin: 100px auto;
+}
+
+.row {
+    display: flex;
+    background-color: #ccc;
+}
+.col{
+    width: 100%;
+    padding: 25px;
+    margin: 15px;
+    background-color: rgb(233, 19, 19);
+    display:flex;
+    justify-content: center;
+    color: black;
+}
+.section_2 .row {
+    flex-wrap: wrap;
+}
+.section_2 .col {
+    width: calc(33.3333% - 30px);
+}
+
+.section_3 .row {
+    justify-content: space-between;
+}
+.section_3 .col {
+    width: 200px;
+}
+
+.section_4 .row {
+    align-items: center;
+}
+.section_4 .col {
+    background: none;
+    color: black;
+}
+img {
+    max-width: 100%;
+}
+
+.section_5 .row {
+    flex-wrap:wrap;
+    justify-content: center;
+    
+}
+
+.section_5 .col {
+    width: calc(33.3333% - 30px);
+    
+}
+
+.section_6 .row {
+    flex-wrap:wrap;
+    justify-content: center;
+    
+}
+
+.section_6 .col-50 {
+    width: calc(50% - 30px);
+    
+}
+.section_6 .col-25 {
+    width: calc(25% - 30px);
+    
+}
+
+.section_7 .row {
+    flex-wrap:wrap;
+    justify-content: center;
+    
+}
+.section_7 .col-66{
+    width: calc(66.6% - 30px);
+    
+}
+.section_7 .col-33{
+    width: calc(33.3% - 30px);
+    
+}
+.section_7 .col-25 {
+    width: calc(25% - 30px);
+    
+}
+
+.section_8 .row wrap{
+    flex-wrap:wrap;
+    justify-content: center;
+}
+.section_8 .col-4{
+    display: block;
+    padding: 15px;
+    text-align: center;
+    color: black;
+    box-shadow: 0 15px 45px rgba(0,0,0, 0.4);
+    
+}
+.section_8 .col-4{
+    display: block;
+    padding: 15px;
+    text-align: center;
+    color: black;
+    box-shadow: 0 15px 45px rgba(0,0,0, 0.4);
+}
+.section_8 .col-4{
+    display: block;
+    padding: 15px;
+    text-align: center;
+    color: black;
+    box-shadow: 0 15px 45px rgba(0,0,0, 0.4);
+
+}
+.section_8 .col-4 img{
+    padding: 20px;
+    border: 1px solid rgba(0,0,0, 0.2);
+}
+.section_8 .col-4 h3 {
+    font-size: 20px;
+    font-family: 700px;
+    text-shadow: 0 0 0.2em #87F, 
+                 0 0 0.2em #87F,
+                 0 0 0.2em #87F;
+}
+
+/* flex-direction — определяет направление главной оси. Возможные значения: row (по умолчанию), row-reverse, column, column-reverse. 
+flex-wrap — определяет, будут ли элементы переноситься на новую строку, если им не хватит места в ряду. Значения: nowrap (по умолчанию), wrap, wrap-reverse. 
+justify-content — управляет выравниванием элементов вдоль главной оси. Значения: flex-start, flex-end, center, space-between, space-around, space-evenly. 
+align-items — определяет выравнивание элементов вдоль поперечной оси. Значения: flex-start, flex-end, center, baseline, stretch. */
